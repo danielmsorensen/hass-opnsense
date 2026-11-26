@@ -1,5 +1,51 @@
 # Changelog
 
+## [1.4.0](https://github.com/travisghansen/hass-opnsense/compare/v1.3.3...v1.4.0) (2026-11-26)
+
+
+### Features
+
+* read firmware requirements from aiopnsense ([#814](https://github.com/travisghansen/hass-opnsense/issues/814)) ([7aeba03](https://github.com/travisghansen/hass-opnsense/commit/7aeba03e80c04f66a6eb99f1dfc580b23789b609))
+
+
+### Bug Fixes
+
+* avoid deprecated DeviceInfo setters ([#821](https://github.com/travisghansen/hass-opnsense/issues/821)) ([7b2e2e7](https://github.com/travisghansen/hass-opnsense/commit/7b2e2e7bb18ac348bdf64b75876965675a562b47))
+* send explicit target state from VPN switches ([#813](https://github.com/travisghansen/hass-opnsense/issues/813)) ([e822a3b](https://github.com/travisghansen/hass-opnsense/commit/e822a3bb823e52a154eb879c172aaf5bc74a79e3))
+
+
+### Dependencies
+
+* **aiopnsense:** bump to 1.5.0 ([#812](https://github.com/travisghansen/hass-opnsense/issues/812)) ([66f1bb0](https://github.com/travisghansen/hass-opnsense/commit/66f1bb098880a4435b0b1042f836338569a85c1d))
+* **aiopnsense:** bump to 1.6.0 ([#822](https://github.com/travisghansen/hass-opnsense/issues/822)) ([2a7d702](https://github.com/travisghansen/hass-opnsense/commit/2a7d7020c6d7223df1d66eafd99b3bac049af668))
+* update prek hooks ([#805](https://github.com/travisghansen/hass-opnsense/issues/805)) ([09cdcf7](https://github.com/travisghansen/hass-opnsense/commit/09cdcf7c3f56798e1e42be6da113bbb1288ebd5e))
+* update prek hooks ([#820](https://github.com/travisghansen/hass-opnsense/issues/820)) ([41255a4](https://github.com/travisghansen/hass-opnsense/commit/41255a4f50fd2cfd6670a705fd94b1ceb010520d))
+
+
+### Documentation
+
+* add coding standards, domain glossary, and agent skill configuration ([#816](https://github.com/travisghansen/hass-opnsense/issues/816)) ([06b6dd0](https://github.com/travisghansen/hass-opnsense/commit/06b6dd08fa79d9b086bc41df37f3b0382737b79e))
+* **agents:** allow read-only network lookups without asking ([#819](https://github.com/travisghansen/hass-opnsense/issues/819)) ([aa58b87](https://github.com/travisghansen/hass-opnsense/commit/aa58b877b241fe897a3677677670d6de998515d3))
+* align glossary terms with aiopnsense ([#818](https://github.com/travisghansen/hass-opnsense/issues/818)) ([8736920](https://github.com/travisghansen/hass-opnsense/commit/87369203bb5d1bd3072bf1daeb68cc2a51109d92))
+
+
+### Miscellaneous Chores
+
+* align user-facing text with the glossary ([#817](https://github.com/travisghansen/hass-opnsense/issues/817)) ([0d98e4d](https://github.com/travisghansen/hass-opnsense/commit/0d98e4d9d7f00ec602dc2fea1b204ae00c063c4b))
+
+
+### Tests
+
+* cover empty WireGuard inventory in repair reconciliation ([#815](https://github.com/travisghansen/hass-opnsense/issues/815)) ([e33833e](https://github.com/travisghansen/hass-opnsense/commit/e33833e64c5746202db3077a7c900a34e3f4f5ee))
+* guard against upstream firmware requests ([#810](https://github.com/travisghansen/hass-opnsense/issues/810)) ([5560de9](https://github.com/travisghansen/hass-opnsense/commit/5560de975db66d07c625ad3491b8e9f8b81b6c2f))
+
+
+### Build System
+
+* **deps-dev:** bump the python-dependencies group with 6 updates ([#804](https://github.com/travisghansen/hass-opnsense/issues/804)) ([de020c9](https://github.com/travisghansen/hass-opnsense/commit/de020c9f55a6b25457741517b048c03a6a3f4c61))
+* **deps-dev:** bump the python-dependencies group with 6 updates ([#807](https://github.com/travisghansen/hass-opnsense/issues/807)) ([089512c](https://github.com/travisghansen/hass-opnsense/commit/089512cfe594725546d71059deb58866383c9af4))
+* **deps:** bump py-cov-action/python-coverage-comment-action ([#806](https://github.com/travisghansen/hass-opnsense/issues/806)) ([5373b5c](https://github.com/travisghansen/hass-opnsense/commit/5373b5ca0d380904223a3b4204895655c1909884))
+
 ## [1.3.3](https://github.com/travisghansen/hass-opnsense/compare/v1.3.2...v1.3.3) (2026-11-07)
 
 
